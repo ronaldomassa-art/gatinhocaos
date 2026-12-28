@@ -4,4 +4,4 @@
 - **Chango**, letra dos títulos. SIL Open Font License 1.1.
 - **Baloo 2**, letra dos textos. SIL Open Font License 1.1.
 
-As cópias das licenças estão em `licencas/`.
+As cópias das licenças estão nos arquivos `licenca-*.txt`.
